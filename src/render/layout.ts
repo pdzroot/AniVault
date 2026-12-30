@@ -284,7 +284,7 @@ ${bannerBlock}
   <a href="${o.siteUrl}/" class="nav-logo"><img src="${o.siteUrl}/assets/img/site-img/aninetbox-logo.png" alt="AninetBox" width="26" height="26" style="border-radius:6px;vertical-align:middle;margin-right:6px;">Ani<span>netBox</span></a>
   <ul class="nav-links">
     <li><a href="${o.siteUrl}/" class="${active('index')}">${icon('home', 'icon-small')} Home</a></li>
-    <li><a href="${o.siteUrl}/browse" class="${active('browse')}">${icon('search', 'icon-small')} Browse</a></li>
+    <li><a href="${o.siteUrl}/browse" class="${active('browse')}">${icon('search', 'icon-small')} Search</a></li>
     <li><a href="${o.siteUrl}/seasonal" class="${active('seasonal')}">${icon('fire', 'icon-small')} Seasonal</a></li>
     <li><a href="${o.siteUrl}/top" class="${active('top')}">${icon('trophy', 'icon-small')} Top</a></li>
     <li><a href="${o.siteUrl}/schedule" class="${active('schedule')}">${icon('calendar', 'icon-small')} Schedule</a></li>
@@ -310,7 +310,7 @@ window.__currentPage = '${o.currentPage}';
     <button type="submit">${icon('search', 'icon-small')}</button>
   </form>
   <a href="${o.siteUrl}/" class="${active('index')}">${icon('home', 'icon-small')} Home</a>
-  <a href="${o.siteUrl}/browse" class="${active('browse')}">${icon('search', 'icon-small')} Browse</a>
+  <a href="${o.siteUrl}/browse" class="${active('browse')}">${icon('search', 'icon-small')} Search</a>
   <a href="${o.siteUrl}/seasonal" class="${active('seasonal')}">${icon('fire', 'icon-small')} Seasonal</a>
   <a href="${o.siteUrl}/top" class="${active('top')}">${icon('trophy', 'icon-small')} Top Anime</a>
   <a href="${o.siteUrl}/schedule" class="${active('schedule')}">${icon('calendar', 'icon-small')} Schedule</a>
@@ -403,7 +403,7 @@ export function renderFooter(o: { siteUrl: string; currentUser: CurrentUser | nu
       <h4 class="footer-heading">Navigate</h4>
       <ul class="footer-links">
         <li><a href="${o.siteUrl}/">${icon('home', 'icon-inline')} Home</a></li>
-        <li><a href="${o.siteUrl}/browse">${icon('search', 'icon-inline')} Browse</a></li>
+        <li><a href="${o.siteUrl}/browse">${icon('search', 'icon-inline')} Search</a></li>
         <li><a href="${o.siteUrl}/seasonal">${icon('fire', 'icon-inline')} Seasonal</a></li>
         <li><a href="${o.siteUrl}/top">${icon('trophy', 'icon-inline')} Top Anime</a></li>
         <li><a href="${o.siteUrl}/schedule">${icon('calendar', 'icon-inline')} Schedule</a></li>
@@ -416,13 +416,12 @@ export function renderFooter(o: { siteUrl: string; currentUser: CurrentUser | nu
         <li><a href="${o.siteUrl}/terms">${icon('terms', 'icon-inline')} Terms of Use</a></li>
         <li><a href="${o.siteUrl}/privacy">${icon('shield', 'icon-inline')} Privacy Policy</a></li>
         ${cu ? `<li><a href="${o.siteUrl}/bug-reports">${icon('alert', 'icon-inline')} Report a Bug</a></li>` : ``}
-        <li><a href="mailto:abdullahalmahim585@gmail.com">${icon('mail', 'icon-inline')} Contact</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="footer-bottom-left"><span>© ${year} AninetBox. All rights reserved.</span></div>
-    <span>Made with ♥ for anime fans</span>
+    <span>for anime fans</span>
   </div>
 </footer>
 
