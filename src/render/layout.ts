@@ -421,7 +421,7 @@ export function renderFooter(o: { siteUrl: string; currentUser: CurrentUser | nu
   </div>
   <div class="footer-bottom">
     <div class="footer-bottom-left"><span>© ${year} AninetBox. All rights reserved.</span></div>
-    <span>for anime fans</span>
+    <span>Made with AninetBox for anime fans</span>
   </div>
 </footer>
 
