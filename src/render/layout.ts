@@ -73,7 +73,7 @@ ${og.type === 'video.episode' ? `
 <meta name="twitter:description" content="${h(og.description ?? '')}">
 <meta name="twitter:image" content="${h(og.image ?? '')}">
 <meta name="twitter:site" content="@AninetBox">
-<meta name="theme-color" content="#7c3aed">`
+<meta name="theme-color" content="#ef4444">`
     : `
 <meta property="og:title" content="${h(o.siteName)}.co">
 <meta property="og:description" content="Watch all anime subbed & dubbed Ad-free on AninetBox!">
@@ -87,7 +87,7 @@ ${og.type === 'video.episode' ? `
 <meta name="twitter:title" content="${h(o.siteName)}.co">
 <meta name="twitter:description" content="Watch all anime subbed & dubbed Ad-free on AninetBox!">
 <meta name="twitter:image" content="${o.siteUrl}/assets/img/site-img/embed.png">
-<meta name="theme-color" content="#7c3aed">`;
+<meta name="theme-color" content="#ef4444">`;
 
   const bannerBlock = o.bannerEnabled && o.bannerMessage
     ? `<div style="padding:10px 20px;font-size:0.88rem;text-align:center;background:${BANNER_COLORS[o.bannerType ?? 'info']};border-bottom:1px solid ${BANNER_BORDERS[o.bannerType ?? 'info']};color:var(--text-primary);">${BANNER_ICONS[o.bannerType ?? 'info']} ${h(o.bannerMessage)}</div>`
@@ -158,7 +158,7 @@ ${(() => {
   const cssName = pageCss[o.currentPage];
   return cssName ? `<link rel="stylesheet" href="${o.siteUrl}/assets/css/${cssName}.css">` : '';
 })()}
-<link rel="stylesheet" href="${o.siteUrl}/assets/css/anivexa-theme.css?v=2">
+<link rel="stylesheet" href="${o.siteUrl}/assets/css/anivexa-theme.css?v=3">
 <link rel="icon" type="image/png" href="${o.siteUrl}/assets/img/site-img/aninetbox-logo.png">
 <link rel="canonical" href="${h(og?.url ?? o.requestUrl)}">
 <script type="application/ld+json">

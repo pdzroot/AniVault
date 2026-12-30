@@ -1,44 +1,42 @@
 /* ==========================================================================
-   Anivexa-inspired theme layer for AniVault.
-   Loaded after style.css — reuses AniVault's existing CSS variable names
-   and component classes so the whole site re-themes automatically, then
-   adds the new home-page components (hero slider, genre bar, scroll rows,
-   sidebar widget) that mirror Anivexa's layout.
+   AninetBox Cinema Dark theme layer.
+   Loaded after style.css — re-themes the entire site cleanly using CSS
+   custom properties so layout, scripts, and responsiveness stay intact.
    ========================================================================== */
 
 
 :root {
-  --bg-base:       #080808;
-  --bg-surface:    #0d0d0d;
-  --bg-card:       #0f0f0f;
-  --bg-hover:      #1a1a1a;
-  --accent:        #7c3aed;
-  --accent-2:      #9d6ef8;
-  --accent-dim:    #5b21b6;
-  --accent-glow:   rgba(124,58,237,0.28);
+  --bg-base:       #09090b;
+  --bg-surface:    #111114;
+  --bg-card:       #141418;
+  --bg-hover:      #1f1f25;
+  --accent:        #ef4444;
+  --accent-2:      #f87171;
+  --accent-dim:    #b91c1c;
+  --accent-glow:   rgba(239,68,68,0.28);
   --gold:          #f5c842;
   --teal:          #22c55e;
-  --purple:        #9d6ef8;
-  --blue:          #54a0ff;
-  --text-primary:  #ffffff;
-  --text-secondary:#8a8aa3;
-  --text-muted:    #4a4a5c;
-  --border:        rgba(255,255,255,0.07);
-  --border-accent: rgba(124,58,237,0.5);
-  --glass-bg:      rgba(8,8,8,0.85);
-  --glass-border:  rgba(255,255,255,0.06);
-  --radius-sm:     6px;
-  --radius-md:     10px;
+  --purple:        #f87171;
+  --blue:          #60a5fa;
+  --text-primary:  #fafafa;
+  --text-secondary:#a1a1aa;
+  --text-muted:    #52525b;
+  --border:        rgba(255,255,255,0.08);
+  --border-accent: rgba(239,68,68,0.5);
+  --glass-bg:      rgba(9,9,11,0.82);
+  --glass-border:  rgba(255,255,255,0.08);
+  --radius-sm:     8px;
+  --radius-md:     12px;
   --radius-lg:     16px;
   --radius-xl:     24px;
   --radius-pill:   999px;
   --font-display:  'Outfit', sans-serif;
   --font-body:     'Outfit', sans-serif;
-  --shadow-card:   0 4px 32px rgba(0,0,0,0.8);
-  --shadow-glow:   0 8px 40px var(--accent-glow);
+  --shadow-card:   0 6px 32px rgba(0,0,0,0.75);
+  --shadow-glow:   0 10px 36px var(--accent-glow);
   --grad-accent:   linear-gradient(135deg, var(--accent), var(--accent-dim));
-  --grad-card:     linear-gradient(180deg, transparent 35%, rgba(8,8,8,0.98) 100%);
-  --grad-hero:     linear-gradient(0deg, rgba(8,8,8,0.96) 0%, rgba(8,8,8,0.35) 55%, transparent 100%);
+  --grad-card:     linear-gradient(180deg, transparent 35%, rgba(9,9,11,0.98) 100%);
+  --grad-hero:     linear-gradient(0deg, rgba(9,9,11,0.96) 0%, rgba(9,9,11,0.35) 55%, transparent 100%);
   --trans:         all 0.22s cubic-bezier(0.4,0,0.2,1);
   --header-h:      64px;
 }
