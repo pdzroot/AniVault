@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "wrangler dev",
-    "start": "wrangler dev --ip 0.0.0.0 --port ${PORT:-8080} ${RAILWAY_PUBLIC_DOMAIN:+--var SITE_URL:https://$RAILWAY_PUBLIC_DOMAIN}",
+    "start": "wrangler dev --ip 0.0.0.0 --port ${PORT:-8080} --var SITE_URL:",
     "deploy": "wrangler deploy",
     "db:schema": "wrangler d1 execute anivault --file=./d1_schema.sql",
     "db:data": "wrangler d1 execute anivault --file=./d1_data.sql",
