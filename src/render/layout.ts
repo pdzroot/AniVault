@@ -410,16 +410,6 @@ export function renderFooter(o: { siteUrl: string; currentUser: CurrentUser | nu
       </ul>
     </div>
     <div class="footer-col">
-      <h4 class="footer-heading">Your Vault</h4>
-      <ul class="footer-links">
-        ${cu ? `
-        <li><a href="${o.siteUrl}/mylist">${icon('list', 'icon-inline')} My List</a></li>
-        <li><a href="${o.siteUrl}/favorites">${icon('heart', 'icon-inline')} Favorites</a></li>
-        <li><a href="${o.siteUrl}/profile">${icon('edit', 'icon-inline')} Edit Profile</a></li>
-        <li><a href="${o.siteUrl}/importexport">${icon('box', 'icon-inline')} Import / Export</a></li>` : ``}
-      </ul>
-    </div>
-    <div class="footer-col">
       <h4 class="footer-heading">Info</h4>
       <ul class="footer-links">
         <li><a href="${o.siteUrl}/announcements">${icon('megaphone', 'icon-inline')} Announcements</a></li>
