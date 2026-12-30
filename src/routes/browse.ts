@@ -221,10 +221,6 @@ browseRoutes.get('/browse', async (c) => {
             </select>
           </div>
           <div class="filter-section">
-            <div class="filter-section-label">Year</div>
-            <input class="form-control" type="number" name="year" min="1960" max="2100" value="${year || ""}" placeholder="Any year">
-          </div>
-          <div class="filter-section">
             <div class="filter-section-label">Search</div>
             <div class="filter-search-wrap">
               ${icon('search', 'icon-small')}
